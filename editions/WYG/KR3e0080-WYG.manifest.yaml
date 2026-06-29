@@ -1,0 +1,44 @@
+canonical_identifier: bkk:krp/KR3e0080/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3e0080/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 奇經八脈考
+  date: '2015-08-24 23:07:52.053542'
+  source:
+    repository: kanripo
+    path: KR3e0080
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3e0080_000-WYG.yaml, hash: 'sha256:c375f0f229dc5b7a7336471c4c43640f42ae9f4c236d32259c300b9ad10a0b27'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3e0080_000-WYG.markers.yaml, hash: 'sha256:bebe5d53db13cd907a2f8a4b93fee0998208b9825a780133ac0d0d13d55f4399'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3e0080_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 279
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3e0080_WYG_000-3a
+    span:
+    - body
+    - 279
+    - 12438
+  label: 竒經八脉攷
+  type: section
+  level: 1
+hash: sha256:1ebc0529814f8d819dfbb30418f506906c6c7fba7759cdd182475b7f81b33e02
