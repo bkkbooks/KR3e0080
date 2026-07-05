@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3e0080_000.yaml, hash: 'sha256:6cb5c9ffbca4f137f6905c3ce54c8698f4a50480e2bf906665a1048f58e00ad4'}
+  - {seq: 0, filename: KR3e0080_000.yaml, hash: 'sha256:fd005684fbe485d50f4be37e9952fa13a88272783ba49b936124937f70443854'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3e0080_000.markers.yaml, hash: 'sha256:fed7268bb3cd4db678ca7a028eb0f745907baa2d3d896e1a9e07fb7273f6fdeb'}
+  - {seq: 0, role: markers, filename: assets/KR3e0080_000.markers.yaml, hash: 'sha256:2baabf030e6a7b458bc29c7ad9da4221c75c020671f9734bdf2f9097379e93b8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,4 @@ table_of_contents:
   label: 竒經八脉攷
   type: section
   level: 1
-hash: sha256:bf4960c3fb083ada5666f55486283333be68d4c611415fdddc2cdce22b98ca08
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:45556782d16c29ec4c2f0bbf91d3f11848cb6eac7b4915c1b83a6bda6594bd37
