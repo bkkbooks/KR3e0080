@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3e0080/v1
 canonical_location: https://kanripo.org/bkk/KR3e0080/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 奇經八脈考
   date: '2015-08-24 23:07:52.053542'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3e0080_000.yaml, hash: 'sha256:fd005684fbe485d50f4be37e9952fa13a88272783ba49b936124937f70443854'}
+  - {seq: 0, filename: KR3e0080_000.yaml, hash: 'sha256:9997f47dd2168f63bb5c3562520c560790b5714b8f007f108f37469bbc6ec3cd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3e0080_000.markers.yaml, hash: 'sha256:2baabf030e6a7b458bc29c7ad9da4221c75c020671f9734bdf2f9097379e93b8'}
+  - {seq: 0, role: markers, filename: assets/KR3e0080_000.markers.yaml, hash: 'sha256:1932065a4dc844ee276c63eb40e7635f666f741a0a8b366352ad960112f90773'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,4 +44,7 @@ table_of_contents:
   label: 竒經八脉攷
   type: section
   level: 1
-hash: sha256:45556782d16c29ec4c2f0bbf91d3f11848cb6eac7b4915c1b83a6bda6594bd37
+hash: sha256:a655e808a7c45b2c6c4057e62c98e969ab26a683046b235c6384eab80c60fb14
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
