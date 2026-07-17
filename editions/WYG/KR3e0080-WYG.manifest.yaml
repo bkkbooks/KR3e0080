@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3e0080_000-WYG.yaml, hash: 'sha256:c375f0f229dc5b7a7336471c4c43640f42ae9f4c236d32259c300b9ad10a0b27'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3e0080_000-WYG.markers.yaml, hash: 'sha256:bebe5d53db13cd907a2f8a4b93fee0998208b9825a780133ac0d0d13d55f4399'}
+  - {seq: 0, role: markers, filename: assets/KR3e0080_000-WYG.markers.yaml, hash: 'sha256:3a94d5317be28143751b94cd99c586801de4376933105e90a6ca6b4b35c29f4a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -41,4 +41,4 @@ table_of_contents:
   label: 竒經八脉攷
   type: section
   level: 1
-hash: sha256:1ebc0529814f8d819dfbb30418f506906c6c7fba7759cdd182475b7f81b33e02
+hash: sha256:f83070a95b126611a66b986991781b85966f690811120cfa7defa8d8ea7781c7
